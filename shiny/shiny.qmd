@@ -4,20 +4,17 @@ format: html
 editor: visual
 ---
 
-It's sometimes hard for me to remember shiny app URLs. So, I've put them here. Unfortunately, the two that I work on currently are not available to the general public. Send me an [email](mailto:kevinbaer@ucla.edu){target="_blank"} if you'd like a guided tour!
+A lot of my work has been building websites so users can investigate data visualizations and information on their own time. Unfortunately, this work is not available to the general public. Send me an [email](mailto:kevinbaer@ucla.edu){target="_blank"} if you'd like a guided tour and I'll do my best to accomodate!
 
-+-------------------------------------------------------------------------------------------------+----------------------------------+
-| Name                                                                                            | Notes:                           |
-+=================================================================================================+==================================+
-| [NCAA Men's Volleyball](https://kevinbaer.shinyapps.io/ncaa_mvb/){target="_blank"}              | -   Under active development     |
-|                                                                                                 | -   Password-protected           |
-| [NCAA Women's Volleyball](https://kevinbaer.shinyapps.io/ncaa_wvb/)                             |                                  |
-+-------------------------------------------------------------------------------------------------+----------------------------------+
-| [UCLA Football](https://bruinanalytics.shinyapps.io/ucla-football-consulting/){target="_blank"} | -   Stable                       |
-|                                                                                                 | -   Password-protected           |
-+-------------------------------------------------------------------------------------------------+----------------------------------+
-| NFL Draft Simulator                                                                             | -   Coming soon(ish)             |
-|                                                                                                 | -   Will be open for all to use! |
-+-------------------------------------------------------------------------------------------------+----------------------------------+
++-------------------------------------------------------------------------------------------------+------------------------------+
+| Name                                                                                            | Notes:                       |
++=================================================================================================+==============================+
+| [NCAA Men's Volleyball](https://kevinbaer.shinyapps.io/ncaa_mvb/){target="_blank"}              | -   Under active development |
+|                                                                                                 | -   Password-protected       |
+| [NCAA Women's Volleyball](https://kevinbaer.shinyapps.io/ncaa_wvb/)                             |                              |
++-------------------------------------------------------------------------------------------------+------------------------------+
+| [UCLA Football](https://bruinanalytics.shinyapps.io/ucla-football-consulting/){target="_blank"} | -   Stable                   |
+|                                                                                                 | -   Password-protected       |
++-------------------------------------------------------------------------------------------------+------------------------------+
 
 My main task while I was with the Seattle Mariners this past summer was also R Shiny app development.

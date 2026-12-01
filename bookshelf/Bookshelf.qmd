@@ -4,15 +4,11 @@ editor: visual
 toc: false
 ---
 
-Keep up with my reading habits! Feel free to [email](mailto:kevinbaer@ucla.edu){target="_blank"} me recommendations! (Last updated: September 3rd, 2026)
+Keep up with my reading habits! Feel free to [email](mailto:kevinbaer@ucla.edu){target="_blank"} me recommendations! (Last updated: November 30th, 2026)
 
 ### Currently Reading:
 
--   ⭐ **Bayes Rules!** by Alicia Johnson, Miles Ott, and Mine Dogucu
-
-    -   Accompanied by: **Bayesf22 Notebook** by Andrew Heiss
-
--   **Statistical Rethinking: A Bayesian Course with Examples in R and Stan** by Richard McElreath
+-   ⭐ **Statistical Rethinking: A Bayesian Course with Examples in R and Stan** by Richard McElreath
 
 ### In Progress:
 
@@ -27,11 +23,14 @@ Keep up with my reading habits! Feel free to [email](mailto:kevinbaer@ucla.edu){
 -   **An Introduction to Statistical Learning in R (ISLR)** by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani
     -   Accompanied by: **ISLR tidymodels labs** by Emil Hvitfeldt
 -   **Tidy Modeling with R** by Max Kuhn and Julia Silge
+-   **Bayes Rules!** by Alicia Johnson, Miles Ott, and Mine Dogucu
+    -   Accompanied by: **Bayesf22 Notebook** by Andrew Heiss
 -   **Mastering Shiny** by Hadley Wickham
 -   **ggplot2: Elegant Graphics for Data Analysis** by Hadley Wickham, Danielle Navarro
 -   **Class Notes - Intro To Database Systems** **(CMU 15-445/645 - Fall 2024)** by Andy Pavlo
 -   **Advanced R** by Hadley Wickham
 -   **R for Data Science** by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund
+-   **The Lady Tasting Tea** by David Salsburg
 -   **Class Notes - Introduction to Data Analysis and Regression** (**UCLA Stats 101a - Spring 2025)** by Robert Gould
 -   **Class Notes - Python and Other Technologies for Data Science (UCLA Stats 21 - Fall 2024)** by Miles Chen
 -   **SQL for Data Scientists** by Renée Teat
